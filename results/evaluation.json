@@ -1,0 +1,620 @@
+{
+  "threshold": 1.000000001,
+  "validation": {
+    "n": 32807,
+    "positive": 1164,
+    "prevalence": 0.03548023287712988,
+    "ap": 0.041411254293862165,
+    "auc": 0.5391726296147756,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tn": 31643,
+    "fp": 0,
+    "fn": 1164,
+    "tp": 0,
+    "cost": 11640
+  },
+  "test": {
+    "n": 5404,
+    "positive": 1440,
+    "prevalence": 0.2664692820133235,
+    "ap": 0.2463783232360292,
+    "auc": 0.45164186007399926,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tn": 3964,
+    "fp": 0,
+    "fn": 1440,
+    "tp": 0,
+    "cost": 14400
+  },
+  "test05": {
+    "n": 5404,
+    "positive": 1440,
+    "prevalence": 0.2664692820133235,
+    "ap": 0.2463783232360292,
+    "auc": 0.45164186007399926,
+    "precision": 0.2326388888888889,
+    "recall": 0.37222222222222223,
+    "f1": 0.2863247863247863,
+    "tn": 2196,
+    "fp": 1768,
+    "fn": 904,
+    "tp": 536,
+    "cost": 10808
+  },
+  "baseline": {
+    "n": 5404,
+    "positive": 1440,
+    "prevalence": 0.2664692820133235,
+    "ap": 0.2664692820133235,
+    "auc": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tn": 3964,
+    "fp": 0,
+    "fn": 1440,
+    "tp": 0,
+    "cost": 14400
+  },
+  "runner_up": {
+    "n": 5404,
+    "positive": 1440,
+    "prevalence": 0.2664692820133235,
+    "ap": 0.2508071463994029,
+    "auc": 0.46254511085884076,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tn": 3964,
+    "fp": 0,
+    "fn": 1440,
+    "tp": 0,
+    "cost": 14400
+  },
+  "events": {
+    "false_episodes": 0,
+    "observed_days": 3.7527777777777778,
+    "false_episodes_day": 0.0,
+    "events": [
+      {
+        "event": "2020-06-05 10:00:00",
+        "covered_minutes": 1440,
+        "detected": false,
+        "lead_hours": null
+      }
+    ]
+  },
+  "validation_events": {
+    "false_episodes": 0,
+    "observed_days": 22.78263888888889,
+    "false_episodes_day": 0.0,
+    "events": [
+      {
+        "event": "2020-05-29 23:30:00",
+        "covered_minutes": 1164,
+        "detected": false,
+        "lead_hours": null
+      }
+    ]
+  },
+  "pr3_val_ap": 0.0414112542938621,
+  "ci": {
+    "auc": [
+      0.3741158535824294,
+      0.5275987440565091
+    ],
+    "ap": [
+      0.15223367659125267,
+      0.3431939655090978
+    ],
+    "recall": [
+      0.0,
+      0.0
+    ]
+  },
+  "paired_ap_delta_ci": [
+    -0.01603867371743845,
+    0.0038791366972855492
+  ],
+  "bootstrap_valid": 1000,
+  "paired_p": 0.37962037962037964,
+  "slices": {
+    "load": {
+      "n": 739,
+      "positive": 162,
+      "prevalence": 0.21921515561569688,
+      "ap": 0.22140005740788346,
+      "auc": 0.510730256541926,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tn": 577,
+      "fp": 0,
+      "fn": 162,
+      "tp": 0,
+      "cost": 1620
+    },
+    "idle": {
+      "n": 4665,
+      "positive": 1278,
+      "prevalence": 0.2739549839228296,
+      "ap": 0.25042741985835626,
+      "auc": 0.4416513845398936,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tn": 3387,
+      "fp": 0,
+      "fn": 1278,
+      "tp": 0,
+      "cost": 12780
+    },
+    "night": {
+      "n": 2272,
+      "positive": 480,
+      "prevalence": 0.2112676056338028,
+      "ap": 0.17104054788837997,
+      "auc": 0.3390770321800596,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tn": 1792,
+      "fp": 0,
+      "fn": 480,
+      "tp": 0,
+      "cost": 4800
+    },
+    "day": {
+      "n": 3132,
+      "positive": 960,
+      "prevalence": 0.3065134099616858,
+      "ap": 0.2969973087968377,
+      "auc": 0.47695935965316144,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tn": 2172,
+      "fp": 0,
+      "fn": 960,
+      "tp": 0,
+      "cost": 9600
+    }
+  },
+  "important": [
+    {
+      "feature": "load_switches_30m",
+      "mean": 0.0014451068634994374,
+      "sd": 0.0005390625360945586
+    },
+    {
+      "feature": "tp3_slope_10m",
+      "mean": 0.00042167293445828923,
+      "sd": 0.0004795906732974121
+    },
+    {
+      "feature": "Motor_current",
+      "mean": 0.00034375019147883103,
+      "sd": 0.00015916285844353654
+    },
+    {
+      "feature": "TP2",
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    {
+      "feature": "pressure_delta",
+      "mean": 0.0,
+      "sd": 0.0
+    }
+  ],
+  "local": [
+    {
+      "kind": "correct",
+      "time": "2020-06-01 01:03:00",
+      "truth": 0,
+      "score": 0.3017319987674202,
+      "prediction": 0,
+      "rules": [
+        {
+          "feature": "Oil_temperature",
+          "raw": 65.575,
+          "scaled": 0.8952410780459578,
+          "threshold_scaled": -1.6841012239456177,
+          "branch": ">"
+        },
+        {
+          "feature": "Oil_temperature",
+          "raw": 65.575,
+          "scaled": 0.8952410780459578,
+          "threshold_scaled": 0.24490264803171158,
+          "branch": ">"
+        },
+        {
+          "feature": "DV_pressure",
+          "raw": -0.0219999999999984,
+          "scaled": -0.19408256260148643,
+          "threshold_scaled": -0.19260399788618088,
+          "branch": "<="
+        },
+        {
+          "feature": "DV_pressure",
+          "raw": -0.0219999999999984,
+          "scaled": -0.19408256260148643,
+          "threshold_scaled": -0.19556112587451935,
+          "branch": ">"
+        },
+        {
+          "feature": "Caudal_impulses",
+          "raw": 1.0,
+          "scaled": 0.3470759532475621,
+          "threshold_scaled": -1.267068862915039,
+          "branch": ">"
+        }
+      ]
+    },
+    {
+      "kind": "error",
+      "time": "2020-06-04 10:00:00",
+      "truth": 1,
+      "score": 0.8282274937650382,
+      "prediction": 0,
+      "rules": [
+        {
+          "feature": "Oil_temperature",
+          "raw": 65.475,
+          "scaled": 0.8792327473232242,
+          "threshold_scaled": -1.6841012239456177,
+          "branch": ">"
+        },
+        {
+          "feature": "Oil_temperature",
+          "raw": 65.475,
+          "scaled": 0.8792327473232242,
+          "threshold_scaled": 0.24490264803171158,
+          "branch": ">"
+        },
+        {
+          "feature": "DV_pressure",
+          "raw": -0.0199999999999995,
+          "scaled": -0.18816830550578076,
+          "threshold_scaled": -0.19260399788618088,
+          "branch": ">"
+        },
+        {
+          "feature": "load_switches_30m",
+          "raw": 3.0,
+          "scaled": 0.04514505895360651,
+          "threshold_scaled": -0.2637205794453621,
+          "branch": ">"
+        },
+        {
+          "feature": "DV_pressure",
+          "raw": -0.0199999999999995,
+          "scaled": -0.18816830550578076,
+          "threshold_scaled": -0.17486122995615005,
+          "branch": "<="
+        }
+      ]
+    }
+  ],
+  "stress": {
+    "noise1": {
+      "n": 5404,
+      "positive": 1440,
+      "prevalence": 0.2664692820133235,
+      "ap": 0.2565225056941307,
+      "auc": 0.48018494576185666,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tn": 3964,
+      "fp": 0,
+      "fn": 1440,
+      "tp": 0,
+      "cost": 14400
+    },
+    "noise5": {
+      "n": 5404,
+      "positive": 1440,
+      "prevalence": 0.2664692820133235,
+      "ap": 0.2619613456691317,
+      "auc": 0.4902986251261352,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tn": 3964,
+      "fp": 0,
+      "fn": 1440,
+      "tp": 0,
+      "cost": 14400
+    },
+    "missing1": {
+      "n": 5404,
+      "positive": 1440,
+      "prevalence": 0.2664692820133235,
+      "ap": 0.2472014267304788,
+      "auc": 0.45411253363605786,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tn": 3964,
+      "fp": 0,
+      "fn": 1440,
+      "tp": 0,
+      "cost": 14400
+    },
+    "missing5": {
+      "n": 5404,
+      "positive": 1440,
+      "prevalence": 0.2664692820133235,
+      "ap": 0.24806699296734588,
+      "auc": 0.45568247911761406,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tn": 3964,
+      "fp": 0,
+      "fn": 1440,
+      "tp": 0,
+      "cost": 14400
+    }
+  },
+  "bad_checks": {
+    "schema": true,
+    "timestamp": true,
+    "ordered": true,
+    "unique": false,
+    "finite": false,
+    "digital": false,
+    "nonempty": true,
+    "pressure_range": false
+  },
+  "batches": [
+    {
+      "batch": 1,
+      "start": "2020-06-08 17:58:27",
+      "end": "2020-06-29 16:18:07",
+      "raw_n": 151695,
+      "features_n": 25139,
+      "labelled_n": 24174,
+      "quality": {
+        "schema": true,
+        "timestamp": true,
+        "ordered": true,
+        "unique": true,
+        "finite": true,
+        "digital": true,
+        "nonempty": true,
+        "pressure_range": true
+      },
+      "metrics": {
+        "n": 24174,
+        "positive": 0,
+        "prevalence": 0.0,
+        "ap": null,
+        "auc": null,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "tn": 24174,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0,
+        "cost": 0
+      },
+      "psi": {
+        "load_switches_30m": 0.8415429372434855,
+        "tp3_slope_10m": 0.9843355324675176
+      },
+      "max_psi": 0.9843355324675176,
+      "risk_share": 0.0,
+      "mean_tp3": 8.949429969370302,
+      "load_share": 0.22530729145948525,
+      "low_pressure_share": 0.0,
+      "seconds": 0.734653999999864,
+      "events": {
+        "false_episodes": 0,
+        "observed_days": 16.7875,
+        "false_episodes_day": 0.0,
+        "events": []
+      }
+    },
+    {
+      "batch": 2,
+      "start": "2020-06-29 16:18:17",
+      "end": "2020-07-20 15:58:34",
+      "raw_n": 151695,
+      "features_n": 24026,
+      "labelled_n": 22382,
+      "quality": {
+        "schema": true,
+        "timestamp": true,
+        "ordered": true,
+        "unique": true,
+        "finite": true,
+        "digital": true,
+        "nonempty": true,
+        "pressure_range": true
+      },
+      "metrics": {
+        "n": 22382,
+        "positive": 991,
+        "prevalence": 0.04427665088017157,
+        "ap": 0.055446043693698675,
+        "auc": 0.605009009843677,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tn": 21391,
+        "fp": 0,
+        "fn": 991,
+        "tp": 0,
+        "cost": 9910
+      },
+      "psi": {
+        "load_switches_30m": 0.6796420271033825,
+        "tp3_slope_10m": 0.9354235882572399
+      },
+      "max_psi": 0.9354235882572399,
+      "risk_share": 0.0,
+      "mean_tp3": 9.029364438524931,
+      "load_share": 0.16095063681012237,
+      "low_pressure_share": 0.005077832348289353,
+      "seconds": 0.7615059999989171,
+      "events": {
+        "false_episodes": 0,
+        "observed_days": 15.543055555555556,
+        "false_episodes_day": 0.0,
+        "events": [
+          {
+            "event": "2020-07-15 14:30:00",
+            "covered_minutes": 991,
+            "detected": false,
+            "lead_hours": null
+          }
+        ]
+      }
+    },
+    {
+      "batch": 3,
+      "start": "2020-07-20 15:58:44",
+      "end": "2020-08-10 21:17:52",
+      "raw_n": 151695,
+      "features_n": 24484,
+      "labelled_n": 23043,
+      "quality": {
+        "schema": true,
+        "timestamp": true,
+        "ordered": true,
+        "unique": true,
+        "finite": true,
+        "digital": true,
+        "nonempty": true,
+        "pressure_range": true
+      },
+      "metrics": {
+        "n": 23043,
+        "positive": 0,
+        "prevalence": 0.0,
+        "ap": null,
+        "auc": null,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "tn": 23043,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0,
+        "cost": 0
+      },
+      "psi": {
+        "load_switches_30m": 0.3983795143141682,
+        "tp3_slope_10m": 0.8832937052975135
+      },
+      "max_psi": 0.8832937052975135,
+      "risk_share": 0.0,
+      "mean_tp3": 9.037386129717365,
+      "load_share": 0.12473452050318576,
+      "low_pressure_share": 0.0021238359745139684,
+      "seconds": 0.6302429000006669,
+      "events": {
+        "false_episodes": 0,
+        "observed_days": 16.002083333333335,
+        "false_episodes_day": 0.0,
+        "events": []
+      }
+    },
+    {
+      "batch": 4,
+      "start": "2020-08-10 21:18:01",
+      "end": "2020-09-01 03:59:50",
+      "raw_n": 151695,
+      "features_n": 24117,
+      "labelled_n": 23125,
+      "quality": {
+        "schema": true,
+        "timestamp": true,
+        "ordered": true,
+        "unique": true,
+        "finite": true,
+        "digital": true,
+        "nonempty": true,
+        "pressure_range": true
+      },
+      "metrics": {
+        "n": 23125,
+        "positive": 0,
+        "prevalence": 0.0,
+        "ap": null,
+        "auc": null,
+        "precision": 0.0,
+        "recall": null,
+        "f1": 0.0,
+        "tn": 23125,
+        "fp": 0,
+        "fn": 0,
+        "tp": 0,
+        "cost": 0
+      },
+      "psi": {
+        "load_switches_30m": 1.4621186077078823,
+        "tp3_slope_10m": 0.9491233370893253
+      },
+      "max_psi": 1.4621186077078823,
+      "risk_share": 0.0,
+      "mean_tp3": 9.058777667205707,
+      "load_share": 0.12990836339511547,
+      "low_pressure_share": 0.0,
+      "seconds": 0.668952400001217,
+      "events": {
+        "false_episodes": 0,
+        "observed_days": 16.05902777777778,
+        "false_episodes_day": 0.0,
+        "events": []
+      }
+    }
+  ],
+  "model_sha256": "50c192b7e4130916a69dab6719262b1226ebc599e26183ae7801cfd1d3dcf050",
+  "decision": "Только теневой учебный режим; автоматические эксплуатационные решения запрещены",
+  "retrain": {
+    "train_n": 159100,
+    "train_end": "2020-06-27 08:11:00",
+    "evaluation_batch": 2,
+    "candidate": {
+      "n": 22382,
+      "positive": 991,
+      "prevalence": 0.04427665088017157,
+      "ap": 0.046062912416094906,
+      "auc": 0.5074366885061246,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tn": 21391,
+      "fp": 0,
+      "fn": 991,
+      "tp": 0,
+      "cost": 9910
+    },
+    "champion": {
+      "n": 22382,
+      "positive": 991,
+      "prevalence": 0.04427665088017157,
+      "ap": 0.055446043693698675,
+      "auc": 0.605009009843677,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tn": 21391,
+      "fp": 0,
+      "fn": 991,
+      "tp": 0,
+      "cost": 9910
+    },
+    "promote": false,
+    "reason": "Недостаточно независимых событий и не выполнены условия приемки; действующая версия сохранена"
+  }
+}

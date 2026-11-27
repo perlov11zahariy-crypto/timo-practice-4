@@ -1,0 +1,93 @@
+{
+  "test_rules": {
+    "off": {
+      "total": 0,
+      "false": 0,
+      "false_per_day": 0.0,
+      "lead_hours": null
+    },
+    "half": {
+      "total": 101,
+      "false": 80,
+      "false_per_day": 21.317542561065878,
+      "lead_hours": 24.0
+    }
+  },
+  "validation_half": {
+    "n": 32807,
+    "positive": 1164,
+    "prevalence": 0.03548023287712988,
+    "ap": 0.041411254293862165,
+    "auc": 0.5391726296147756,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tn": 30793,
+    "fp": 850,
+    "fn": 1164,
+    "tp": 0,
+    "cost": 12490
+  },
+  "bad_quality": {
+    "schema": true,
+    "nonempty": true,
+    "timestamp": true,
+    "ordered": true,
+    "unique": false,
+    "finite": false,
+    "digital": false,
+    "pressure": false,
+    "current": true,
+    "temperature": true
+  },
+  "batch_quality": [
+    {
+      "schema": true,
+      "nonempty": true,
+      "timestamp": true,
+      "ordered": true,
+      "unique": true,
+      "finite": true,
+      "digital": true,
+      "pressure": true,
+      "current": true,
+      "temperature": true
+    },
+    {
+      "schema": true,
+      "nonempty": true,
+      "timestamp": true,
+      "ordered": true,
+      "unique": true,
+      "finite": true,
+      "digital": true,
+      "pressure": true,
+      "current": true,
+      "temperature": true
+    },
+    {
+      "schema": true,
+      "nonempty": true,
+      "timestamp": true,
+      "ordered": true,
+      "unique": true,
+      "finite": true,
+      "digital": true,
+      "pressure": true,
+      "current": true,
+      "temperature": true
+    },
+    {
+      "schema": true,
+      "nonempty": true,
+      "timestamp": true,
+      "ordered": true,
+      "unique": true,
+      "finite": true,
+      "digital": true,
+      "pressure": true,
+      "current": true,
+      "temperature": true
+    }
+  ]
+}

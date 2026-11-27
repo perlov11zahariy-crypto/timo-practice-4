@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "bootstrap": 1000,
+  "block_minutes": 60,
+  "cost_FN": 10,
+  "cost_FP": 1,
+  "accept": {
+    "auc": 0.7,
+    "ap_lift": 1.5,
+    "recall": 0.7,
+    "false_alerts_day": 2
+  },
+  "monitor": {
+    "psi_warn": 0.1,
+    "psi_critical": 0.25,
+    "auc_drop": 0.05,
+    "ap_relative_drop": 0.2
+  },
+  "decision": "shadow_only_until_acceptance",
+  "threshold_source": "validation May only",
+  "batch_labels": "delayed 24h; retrospective journal available after batch end",
+  "created_before_test": true,
+  "threshold": 1.000000001
+}
